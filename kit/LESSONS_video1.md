@@ -11,3 +11,5 @@
 9. Free fixes in the sandbox: trim, captions, strip music (separate_stems), transcript (faster-whisper).
 10. Never burn captions in. Deliver clean video + .srt; Dave styles text in his own editor.
 11. Never strip music with stem separation: it takes the sound effects with it. Prompt "no music" at generation instead.
+12. Start stills must show the moment BEFORE the action (Beth was already looking at the ceiling, so the reaction came before the cause).
+13. Things the AI drops must be told to stay on the floor; avoid throws and swings.
