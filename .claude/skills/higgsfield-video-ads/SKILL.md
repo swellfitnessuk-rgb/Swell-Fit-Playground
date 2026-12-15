@@ -65,3 +65,21 @@ Block order, only the blocks needed:
 - Draft workflow: get timing and motion right at 480p, then render the final at 1080p.
 - Costs the tutorial showed (older, higher than this account's quote): 45 s at 720p 157.5 credits, 1080p 303.75.
 - **Our live quotes (2026-12-15, happy_wan, 45 s, 9:16, audio on): 720p = 90 credits, 480p = 45 credits.** Balance then: 206.45 credits. Always re-quote.
+
+## Director workflow notes from two tutorials (YouTube ktGkJfxNN9M and vUYq38wC_xI, Adil; via Gemini, 2026-12-15)
+Treat as one creator's workflow; Gemini's reading, not verified frame by frame.
+
+**Ktg: "3-hero commercial" (assets, scenes, editing)**
+- Three stages: **Assets -> Scenes -> Editing.** Director mindset: plan like a real shoot, split the story into blocks (one block = one prompt, can hold several scenes) before generating.
+- **4-beat structure: Setup, Problem, Choice, Resolution.** Maps neatly onto our hook -> pain -> solution -> CTA. When intercutting stories, match beats to beats (setup to setup, etc.) and give every cut a reason.
+- **Asset sheets before scenes:** clean character sheet (grey background, body views, big face close-up), outfit sheets, prop sheets, a flat-graphic logo made separately so the model doesn't invent a logo each time. Upload sheets for background people too or the model invents random inconsistent ones.
+  -> For Swell: build a **Swell Fitbag sheet from real photos** (front, side, filled, folded, logo close-up) and a mannequin/character sheet; use them as references in every shot.
+- **Draft cheap, finalise once:** 480p drafts to judge movement and framing, then render the final at 1080p. Combine the best parts of different takes in the edit.
+- **Use physical reference for complex motion:** if text can't describe a movement (squat, knee lift, warm-up), film yourself or a friend doing it and feed that video as a reference. -> For exercise accuracy (split squat, carry) film Martin/a coach with the real bag first.
+- Common mistakes: plastic skin from over-smoothing image models; colour/lighting presets that shift every shot (pick one preset up front); missing sheets for background characters; relying on words alone for complex motion (wastes credits).
+- Quality checks: compare faces, logos, kit details to the sheets; check intercut beats make narrative sense.
+
+**vUY: 3D blocking before generation**
+- Plan camera paths and character/object movement in a rough 3D scene (Blender with the Higgsfield plugin, or the browser tool "3D Jutsu"), export the blocking as a **motion/video reference**, add character sheets and location reference images, then generate (Cinema-style model, 15-30 s, one continuous shot). Text alone for complex multi-location shots "falls apart"; blocking locks in the camera and saves re-rolls and credits.
+- Higgsfield MCP has `scene_builder_3d_*` tools and a `/3d-jutsu` preset (load with `get_preset_instructions {preset:"/3d-jutsu"}`) for this. Useful later for a controlled product-demo camera move; not needed for a simple explainer.
+- Prompting pattern he uses: give the agent the story, ask for separate editable paths for camera and characters, then refine one change at a time (e.g. keep the opening, replace the ending).
