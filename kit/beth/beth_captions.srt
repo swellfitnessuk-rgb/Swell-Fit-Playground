@@ -1,0 +1,15 @@
+1
+00:00:03,100 --> 00:00:04,200
+Six fifteen.
+
+2
+00:00:04,600 --> 00:00:05,500
+Everyone's asleep.
+
+3
+00:00:06,900 --> 00:00:08,400
+No clanging iron. Just you.
+
+4
+00:00:10,100 --> 00:00:12,300
+Fifteen minutes, and a bag of water.
