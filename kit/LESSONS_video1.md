@@ -13,3 +13,5 @@
 11. Never strip music with stem separation: it takes the sound effects with it. Prompt "no music" at generation instead.
 12. Start stills must show the moment BEFORE the action (Beth was already looking at the ceiling, so the reaction came before the cause).
 13. Things the AI drops must be told to stay on the floor; avoid throws and swings.
+
+14. Reactions: ask for a wince/grimace with head level, "no pause", "fluid real-time movement". Never "looks up at the ceiling" — it reads as a staged freeze.
