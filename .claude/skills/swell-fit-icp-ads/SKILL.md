@@ -5,12 +5,24 @@ description: Work out who Swell Fit's ideal customers (ICPs) are and design Meta
 
 # Swell Fit ICP discovery and Meta ad testing
 
-## Business context (from the owner, verify before relying)
-- Product: the "Swell Fit bag", a tool for moving with water, which the owner sees as a new discipline with crossover to calisthenics, posture, pain reduction and fast-twitch work. Core idea: **play**, where results are a side effect of fun, not chasing goals.
-- Owner's brain "goes wide" on ICPs. Job here: narrow to a small number of testable ones, then let ad data pick.
-- Ad formula the owner wants: **hook that stops the scroll -> pain -> solution -> call to action.**
-- Constraint: the buyer needs the physical tool first, so purely online coaching (e.g. the Grow With Joe model) doesn't fit.
-- Unknowns to ask once, then store here: price, what the bag trains for sure (deep core? back?), noise level, size/portability, shipping, claims allowed, existing audience size, ad budget. Do not invent product claims.
+## Business context
+Source: owner's description plus the live site (swellfitness.co.uk, read on 2026-12-15). Re-read the site before writing copy, since prices and stock change.
+
+**Product: The Swell Fit Bag**
+- Water-filled training bag, adjustable 1-10kg (1 litre ~ 1kg). No pump: fill with water, add air by mouth. Empty and fold away after use. Home, park or travel.
+- Price on the product page: **GBP 78.99**, taxes included, shipping at checkout. 2-year limited warranty against manufacturing defects (Limited Edition bag). Site mentions a "triple layer water/air system" and says it was "not built to be the cheapest".
+- Site says to use it for: core and balance work, mobility, warm-ups, controlled strength (squats, lunges, carries, presses, flows). The water shifts, so you control a moving load.
+- Includes "Start with Strength" workout support. Also sells a calisthenics mat, a grounding grip mat, a bag + mat duo (with personal training consultation), free downloads, taster workouts, TDEE calculator, VIP area, blog.
+- Site language to reuse: "Resistance Training. Upgraded", "Don't let life get in the way", "Workout anywhere, anytime", "Make space for movement, not more equipment", "be like water", "strength is freedom", no judgment/intimidation, no gym membership needed.
+- Founder story: Martin built it after setbacks, injuries and trying to stay healthy around work and screens.
+
+**Owner's view:** a new discipline (moving water) with crossover to calisthenics, posture, pain reduction and fast-twitch work. Core idea is **play**: results are a side effect of fun, not goal-chasing.
+
+**Ad formula wanted:** hook that stops the scroll -> pain -> solution -> call to action.
+
+**Constraint:** buyer needs the physical bag first, so pure online coaching (the Grow With Joe model) doesn't fit.
+
+**Still unconfirmed, ask before using in ads:** is the bag actually quiet (not stated on site); does it train the deep core specifically (site says "core and balance", no more); stock status (product JSON says in stock but the page template also shows "Sold out" text, check); ad budget; allowed claims; existing audience size and reviews (none found on the product page).
 
 ## Starting ICP hypotheses (test 4, not 20)
 Treat each as a hypothesis. Within each, the *reason* is a creative angle, not a separate ICP.
