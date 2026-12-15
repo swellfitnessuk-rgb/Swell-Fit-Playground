@@ -1,0 +1,11 @@
+# Lessons from Video 1 (Lauren, "The room moves")
+
+1. Hook first. Frame 1 = the strongest line + the strangest picture. Never open on the "before" routine.
+2. Product doing its thing on screen by 2-3s at the latest.
+3. Hook text on screen from 0s (we add it in the edit).
+4. Every prompt says: "No background music. Only her voice and natural room sound."
+5. Lock the room with a start frame; never give the AI a room image with extra props it can "remember" later.
+6. Hard moves (rows, hinges): attach Dave's real clip as video_reference.
+7. "Room moves" effects come out as camera shake: show the water through the bag and her body instead, and say it in a caption.
+8. Final quality: Seedance finalize = 240 credits; ByteDance upscale of the 480p draft = ~3 credits.
+9. Free fixes in the sandbox: trim, captions, strip music (separate_stems), transcript (faster-whisper).
