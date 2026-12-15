@@ -9,3 +9,5 @@
 7. "Room moves" effects come out as camera shake: show the water through the bag and her body instead, and say it in a caption.
 8. Final quality: Seedance finalize = 240 credits; ByteDance upscale of the 480p draft = ~3 credits.
 9. Free fixes in the sandbox: trim, captions, strip music (separate_stems), transcript (faster-whisper).
+10. Never burn captions in. Deliver clean video + .srt; Dave styles text in his own editor.
+11. Never strip music with stem separation: it takes the sound effects with it. Prompt "no music" at generation instead.
