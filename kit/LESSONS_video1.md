@@ -15,3 +15,5 @@
 13. Things the AI drops must be told to stay on the floor; avoid throws and swings.
 
 14. Reactions: ask for a wince/grimace with head level, "no pause", "fluid real-time movement". Never "looks up at the ceiling" — it reads as a staged freeze.
+15. The identity must show in frame 1 (props, wardrobe, setting), not just the problem. Back it with a call-out on the cover and opening text, added in the edit.
+16. Wording: say "noisy weights", not "clanking iron" (Dave's preference; plainer and more relatable).

@@ -21,7 +21,7 @@ Target length about 12s. One Seedance 2.5 480p draft, then fix only what breaks,
 |---|---|---|
 | 0-2s | Close medium. She sets the monitor down on the sofa arm (soft static hiss) and looks into the lens. | "They're down. You've got fifteen minutes." |
 | 2-8s | She lifts the bag to a front hold and does squats on the rug. The bag sways and she steadies it. | "Feel it shift. Guide it back." |
-| 8-10s | She sets the bag down gently, breathing hard, and glances at the monitor. | "No clanking iron to wake them." |
+| 8-10s | She sets the bag down gently, breathing hard, and glances at the monitor. | "No noisy weights to wake them." |
 | 10-12s | She smiles at the lens. | Spoken CTA: "Tap to see how it fits your nap time." |
 
 Caption offer: Free 30-day follow-along programme, with a real coach on hand for the month.
