@@ -39,3 +39,15 @@ A partially filled flexible vessel moves internally after acceleration, changing
 ## Other rules from the doc
 - Show real product footage; no fake bag imagery, no altered logo; real coach endorsements only with consent; no medical/health data via ad quizzes; no testimonials not from real customers.
 - Higgsfield/AI visuals: illustrative only, labelled as such where the graphic implies physiology.
+
+## Independent check, 15 Dec 2026 (full review: docs/evidence/water-load-evidence-review-2026-12-15.md; Drive doc "10B")
+Claude searched PubMed itself (abstracts only) and verified S01-S08. Added findings:
+- Water-load EMG results are movement- and muscle-specific; many comparisons showed no difference or favoured the stable load. Variability of activation is not "more muscle".
+- No study found measuring transversus abdominis / deep core with a water load; no study of "2x" or "10kg feels like 25kg"; no noise test; no joint-protection test; no Swell Fitbag-specific trial.
+- Unstable loads usually cap the weight you can lift (up to ~32% less in one bench press study; water log 3RM below barbell).
+- A modelled study (PMID 36270086) estimated slightly HIGHER lumbar compression with an unstable load in people with low back pain: never say "protects your lower back".
+- Chronic low back pain RCT (PMID 41562732, aquavest vs weighted vest): pain fell in both groups, balance reach better in aquavest on one measure: no pain-relief superiority claim.
+- Older-women RCT (PMC10971176, 22 women, 12 wks): improved balance/gait measures; healthy women only; do not claim falls prevention.
+- Safe wording: "The water shifts as you move, so your body has to control it", "a different kind of load that complements your weights", "adjustable 1-10 litres".
+- For muscle graphics: one named exercise per video, only supported muscles (e.g. Bulgarian split squat: rectus abdominis, obliques, erector spinae, glutes, biceps femoris, NOT quads), label "illustrative", no EMG numbers, coach/physio sign-off.
+- PMID 32226628 (shoulder pipes) abstract was truncated: unverified, don't use.
